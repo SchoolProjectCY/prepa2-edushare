@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWPF>true</UseWPF>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>MacroRecorder</AssemblyName>
+    <RootNamespace>MacroRecorder</RootNamespace>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <Authors>EduShare</Authors>
+    <Product>Macro Recorder</Product>
+    <Description>Enregistreur et lecteur de macros de clics souris avec répétitions configurables.</Description>
+    <AssemblyVersion>1.0.0.0</AssemblyVersion>
+    <FileVersion>1.0.0.0</FileVersion>
+  </PropertyGroup>
+
+</Project>
