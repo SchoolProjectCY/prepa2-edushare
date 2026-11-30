@@ -1,5 +1,7 @@
 # EduShare - Plateforme de partage de tutoriels en ligne
 
+> Projet scolaire de prépa intégrée 2 à CY Tech (2023-2024).
+
 Bienvenue sur le dépôt GitHub du projet EduShare, une plateforme dédiée au partage de tutoriels en ligne. Ce site permet aux utilisateurs de publier, rechercher et consulter des tutoriels sur divers sujets.
 
 ## Fonctionnalités
@@ -18,7 +20,7 @@ Pour exécuter ce projet localement, vous aurez besoin d'un serveur PHP. Nous re
 ## Installation
 
 1. Clonez ce dépôt ou téléchargez le code source.
-2. Ouvrez un terminal et naviguez jusqu'au dossier racine du projet, `EduShare`.
+2. Ouvrez un terminal et naviguez jusqu'au dossier racine du projet, `prepa2-edushare`.
 3. Lancez un serveur PHP. Sur Visual Studio Code, vous pouvez utiliser la combinaison de touches `Ctrl+Shift+P`, puis tapez `PHP Server: Serve Project`.
 
 ## Structure des fichiers
@@ -36,7 +38,8 @@ Pour exécuter ce projet localement, vous aurez besoin d'un serveur PHP. Nous re
 
 ## Configuration des droits d'accès
 
-Si vous rencontrez des problèmes d'exécution, assurez-vous que le dossier `EduShare` et ses sous-dossiers ont les droits d'accès appropriés. Sur un système Unix/Linux, vous pouvez exécuter :
+Si vous rencontrez des problèmes d'exécution, assurez-vous que le dossier `prepa2-edushare` et ses sous-dossiers ont les droits d'accès appropriés. Sur un système Unix/Linux, vous pouvez exécuter :
 
 ```bash
-chmod -R 755 /chemin/vers/EduShare
+chmod -R 755 /chemin/vers/prepa2-edushare
+```
